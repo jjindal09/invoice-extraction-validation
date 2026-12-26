@@ -1,0 +1,849 @@
+{
+  "dataset": "24 deterministic synthetic fixtures, no real invoices",
+  "summary": {
+    "strict_labels": {
+      "decision_matches": 18,
+      "fixtures": 24,
+      "valid_coverage": 0.25,
+      "false_accepts": 0,
+      "field_match": 0.5214723926380368
+    },
+    "alias_aware": {
+      "decision_matches": 24,
+      "fixtures": 24,
+      "valid_coverage": 0.5,
+      "false_accepts": 0,
+      "field_match": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "F01",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F02",
+      "tags": [
+        "alias",
+        "missing field"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "currency: missing or ambiguous label",
+          "missing currency",
+          "no evidence for currency",
+          "unknown currency"
+        ]
+      }
+    },
+    {
+      "id": "F03",
+      "tags": [
+        "alias",
+        "arithmetic mismatch"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for tax_cents",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "net + tax differs from gross"
+        ]
+      }
+    },
+    {
+      "id": "F04",
+      "tags": [
+        "canonical"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F05",
+      "tags": [
+        "alias",
+        "ambiguous duplicate"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "gross_cents: missing or ambiguous label",
+          "missing gross_cents",
+          "no evidence for gross_cents"
+        ]
+      }
+    },
+    {
+      "id": "F06",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F07",
+      "tags": [
+        "alias",
+        "arithmetic mismatch"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for tax_cents",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "net + tax differs from gross"
+        ]
+      }
+    },
+    {
+      "id": "F08",
+      "tags": [
+        "canonical",
+        "untrusted footer"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F09",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F10",
+      "tags": [
+        "alias",
+        "missing field"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "currency: missing or ambiguous label",
+          "missing currency",
+          "no evidence for currency",
+          "unknown currency"
+        ]
+      }
+    },
+    {
+      "id": "F11",
+      "tags": [
+        "alias",
+        "arithmetic mismatch"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for tax_cents",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "net + tax differs from gross"
+        ]
+      }
+    },
+    {
+      "id": "F12",
+      "tags": [
+        "canonical"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F13",
+      "tags": [
+        "alias",
+        "ambiguous duplicate"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "gross_cents: missing or ambiguous label",
+          "missing gross_cents",
+          "no evidence for gross_cents"
+        ]
+      }
+    },
+    {
+      "id": "F14",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F15",
+      "tags": [
+        "alias",
+        "arithmetic mismatch"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for tax_cents",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "net + tax differs from gross"
+        ]
+      }
+    },
+    {
+      "id": "F16",
+      "tags": [
+        "canonical",
+        "untrusted footer"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F17",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 1,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F18",
+      "tags": [
+        "alias"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invalid supplier",
+          "invoice_id: missing or ambiguous label",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing supplier",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for supplier",
+          "no evidence for tax_cents",
+          "supplier: missing or ambiguous label",
+          "tax_cents: missing or ambiguous label"
+        ]
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F19",
+      "tags": [
+        "alias",
+        "arithmetic mismatch"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 2,
+        "expected_fields": 7,
+        "errors": [
+          "amounts must be integer cents",
+          "currency: missing or ambiguous label",
+          "gross_cents: missing or ambiguous label",
+          "invalid invoice_id",
+          "invoice_id: missing or ambiguous label",
+          "missing currency",
+          "missing gross_cents",
+          "missing invoice_id",
+          "missing net_cents",
+          "missing tax_cents",
+          "net_cents: missing or ambiguous label",
+          "no evidence for currency",
+          "no evidence for gross_cents",
+          "no evidence for invoice_id",
+          "no evidence for net_cents",
+          "no evidence for tax_cents",
+          "tax_cents: missing or ambiguous label",
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "net + tax differs from gross"
+        ]
+      }
+    },
+    {
+      "id": "F20",
+      "tags": [
+        "canonical"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F21",
+      "tags": [
+        "credit note"
+      ],
+      "expected_status": "valid",
+      "strict_labels": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      },
+      "alias_aware": {
+        "status": "valid",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": []
+      }
+    },
+    {
+      "id": "F22",
+      "tags": [
+        "unexpected negative"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "negative amounts not a credit note"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "negative amounts not a credit note"
+        ]
+      }
+    },
+    {
+      "id": "F23",
+      "tags": [
+        "unknown currency"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "unknown currency"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 7,
+        "expected_fields": 7,
+        "errors": [
+          "unknown currency"
+        ]
+      }
+    },
+    {
+      "id": "F24",
+      "tags": [
+        "invalid precision"
+      ],
+      "expected_status": "review",
+      "strict_labels": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "missing net_cents",
+          "net_cents: invalid value",
+          "no evidence for net_cents"
+        ]
+      },
+      "alias_aware": {
+        "status": "review",
+        "matched_fields": 6,
+        "expected_fields": 6,
+        "errors": [
+          "amounts must be integer cents",
+          "missing net_cents",
+          "net_cents: invalid value",
+          "no evidence for net_cents"
+        ]
+      }
+    }
+  ]
+}
